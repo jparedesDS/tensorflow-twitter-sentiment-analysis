@@ -80,9 +80,9 @@ Contributions are welcome! Feel free to:
 3. Acknowledgments
 4. This project leverages Twitter API for data collection and NLP libraries for sentiment analysis.
 
-## ❤️ Why buy me a coffee?
+## ❤️ Why support my work?
 
-If any of my repositories have been useful to you, saved you time, or inspired you in any way, you can support my work by buying me a coffee ☕
+If any of my repositories have been useful to you, saved you time, or inspired you in any way, you can support my work on Ko-fi or Buy Me a Coffee ☕
 Your support helps me to:
 
 Keep projects maintained and improved
@@ -91,8 +91,11 @@ Create new open source repositories
 
 Spend more time documenting and explaining the code
 
-👉 Buy me a coffee here:
+👉 Support me here:
 
+<a href="https://ko-fi.com/jparedesds" target="_blank">
+  <img src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" alt="Support me on Ko-fi" width="222"/>
+</a>
 <a href="https://buymeacoffee.com/joseparedes" target="_blank">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200"/>
 </a>
